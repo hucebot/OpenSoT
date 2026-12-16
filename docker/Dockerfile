@@ -80,9 +80,9 @@ RUN git clone https://gitlab.inria.fr/rochelol/srdfdom-no-ros.git && \
     make -j$(nproc) && \
     make install
 
-RUN git clone -b devel https://github.com/hucebot/xbot2_interface.git && \
+RUN git clone -b pip_packaging https://github.com/hucebot/xbot2_interface.git && \
     cd xbot2_interface && \
-    git checkout no_ros && \
+    git checkout pip_packaging && \
     mkdir -p /home/build/xbot2_interface && \
     cd /home/build/xbot2_interface && \
     cmake -DXBOT2_IFC_BUILD_TESTS=ON -DXBOT2_IFC_BUILD_ROS=OFF -DXBOT2_IFC_BUILD_ROS2=OFF -DCMAKE_BUILD_TYPE:STRING=Release -DBoost_USE_DEBUG_RUNTIME=OFF ../../src/xbot2_interface && \
