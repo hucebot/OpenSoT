@@ -72,10 +72,10 @@ if(${pybind11_FOUND})
     if (NOT SKBUILD)
         # standard cmake-based install used to install viser tools here - may remove this later.
         # pip- installed packaged will the other opensot_viser_tools python package, as a dep.
-        install(
-            DIRECTORY opensot_viser_tools
-            DESTINATION "${OPENSOT_PY_PKG_DIR}"
-        )
+        # install(
+        #     DIRECTORY opensot_viser_tools
+        #     DESTINATION "${OPENSOT_PY_PKG_DIR}"
+        # )
     endif()
 
     install(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/examples

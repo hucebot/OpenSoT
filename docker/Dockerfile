@@ -96,5 +96,9 @@ RUN git clone -b master https://github.com/hucebot/MatLogger2.git && \
     make -j4 && \
     make install
 
+RUN git clone -b main https://github.com/hucebot/opensot_viser_tools.git && \
+    cd opensot_viser_tools && \
+    pip install .
+
 RUN echo "export PYTHONPATH=/usr/local/lib/python3.10/site-packages/:${PYTHONPATH}" >> ~/.bashrc
 RUN ldconfig
