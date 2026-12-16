@@ -7,7 +7,10 @@ find_package(Python REQUIRED COMPONENTS Interpreter Development.Module)
 find_package(pybind11 REQUIRED)
 find_package(Eigen3 REQUIRED)
 
-# find_package(Python3 REQUIRED COMPONENTS Interpreter)
+message(STATUS "Python_FOUND : ${Python_FOUND}")
+message(STATUS "Python_VERSION : ${Python_VERSION}")
+message(STATUS "Python_VERSION_MAJOR : ${Python_VERSION_MAJOR}")
+message(STATUS "Python_VERSION_MINOR : ${Python_VERSION_MINOR}")
 
 message(STATUS "check for pybind11")
 if(${pybind11_FOUND})
@@ -40,8 +43,8 @@ if(${pybind11_FOUND})
         set(OPENSOT_PY_PKG_DIR "${SKBUILD_PLATLIB_DIR}/pyopensot")
         set(OPENSOT_PY_PKG_ROOT_DIR "${SKBUILD_PLATLIB_DIR}")
     else()
-        set(OPENSOT_PY_PKG_DIR "lib/python${Python3_VERSION_MAJOR}.${Python3_VERSION_MINOR}/site-packages/pyopensot")
-        set(OPENSOT_PY_PKG_ROOT_DIR "lib/python${Python3_VERSION_MAJOR}.${Python3_VERSION_MINOR}/site-packages")
+        set(OPENSOT_PY_PKG_DIR "lib/python${Python_VERSION_MAJOR}.${Python_VERSION_MINOR}/site-packages/pyopensot")
+        set(OPENSOT_PY_PKG_ROOT_DIR "lib/python${Python_VERSION_MAJOR}.${Python_VERSION_MINOR}/site-packages")
     endif()
 
     install(TARGETS _pyopensot
