@@ -12,6 +12,7 @@ dependencies = [
     "opensot-model-interface>=5.0,<5.1"
 ]
 license = "Apache-2.0"
+readme = "README.pypi.md"
 
 [project.urls]
 Homepage = "https://github.com/hucebot/opensot"
